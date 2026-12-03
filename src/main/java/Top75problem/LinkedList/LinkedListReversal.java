@@ -1,5 +1,4 @@
 package Top75problem.LinkedList;
-
 public class LinkedListReversal {
     // Definition for singly-linked list node
     public static class ListNode {
