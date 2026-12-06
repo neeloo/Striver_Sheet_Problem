@@ -19,7 +19,6 @@ public class Games3 {
         return bfs(arr, i , vis);
 
     }
-
     private static boolean bfs(int[] arr, int i, boolean[] vis) {
         Queue<Integer>q = new LinkedList<>();
         q.add(i);
