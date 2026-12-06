@@ -1,5 +1,4 @@
 package Top75problem.GamesProblem;
-
 import java.util.LinkedList;
 import java.util.Queue;
 
