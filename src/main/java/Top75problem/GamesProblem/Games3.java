@@ -12,7 +12,6 @@ public class Games3 {
         System.out.println(canjump3(arr, i));
 
     }
-
     private static boolean canjump3(int[] arr, int i) {
         //graph traversal problem
         boolean [] vis = new boolean[arr.length];
