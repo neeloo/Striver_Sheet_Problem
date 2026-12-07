@@ -7,7 +7,6 @@ public class Games1 {
         System.out.println(canJump(arr));
 
     }
-
     private static boolean canJump(int[] arr) {
         //greedy approach-instead of checking every possible jump maintains the maximum reachable index
          int maxReach =0;
