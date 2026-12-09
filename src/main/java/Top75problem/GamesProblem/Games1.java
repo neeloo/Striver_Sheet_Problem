@@ -3,8 +3,7 @@ package Top75problem.GamesProblem;
 public class Games1 {
     public static void main(String[] args) {
         //leedcode -55
-        int arr[] = { 3,2,1,0,4};
-        System.out.println(canJump(arr));
+        int arr[] = {3, 2, 1, 0, 4};
 
     }
     private static boolean canJump(int[] arr) {
