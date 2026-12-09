@@ -5,7 +5,6 @@ public class Games2 {
         int arr[]={2,3,1,1,4};
         System.out.println(canJum2(arr));
     }
-
     private static int canJum2(int[] arr) {
         //return minimum no of jump to reach the last index
         //greedy approach - when we reach current , we must take another jump
