@@ -1,4 +1,5 @@
 package Top75problem.GamesProblem;
+
 public class Games2 {
     public static void main(String[] args) {
         //l-45
