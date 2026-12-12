@@ -3,7 +3,7 @@ package Top75problem.GamesProblem;
 public class Games2 {
     public static void main(String[] args) {
         //l-45
-        int arr []={2,3,1,1,4};
+        int[] arr ={2,3,1,1,4};
         System.out.println(canJum2(arr));
     }
     private static int canJum2(int[] arr) {
