@@ -9,7 +9,6 @@ public class Games3 {
         int [] arr = {4, 2, 3, 0, 3, 1, 2};
         int i = 5;
         System.out.println(canjump3(arr, i));
-
     }
     private static boolean canjump3(int[] arr, int i) {
         //graph traversal problem
