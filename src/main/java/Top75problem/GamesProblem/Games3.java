@@ -3,6 +3,7 @@ package Top75problem.GamesProblem;
 import java.util.*;
 
 public class Games3 {
+
     public static void main(String[] args) {
         //l-1306
         //we can jump i-arr[i] pr i+arr[i]
