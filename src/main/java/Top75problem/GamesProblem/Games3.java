@@ -38,7 +38,6 @@ public class Games3 {
         }
         return false;
     }
-
     private static boolean dfs(int[] arr, int i, boolean[] vis) {
         if (i < 0 || i >= arr.length || vis[i]) {
             return false;
