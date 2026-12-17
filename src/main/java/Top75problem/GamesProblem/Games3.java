@@ -51,5 +51,4 @@ public class Games3 {
         int right = i + arr[i];
         return dfs(arr, left, vis) || dfs(arr, right, vis);
     }
-
 }
