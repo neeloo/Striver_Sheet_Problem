@@ -42,8 +42,7 @@ public class Games3 {
         if (i < 0 || i >= arr.length || vis[i]) {
             return false;
         }
-        if (arr[i] == 0) {
-            return true;}
+        if (arr[i] == 0) {return true;}
         vis[i] = true;
         int left = i - arr[i];
         int right = i + arr[i];
