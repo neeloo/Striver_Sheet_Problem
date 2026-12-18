@@ -9,9 +9,7 @@ public class Games1 {
         //greedy approach-instead of checking every possible jump maintains the maximum reachable index
          int maxReach =0;
          for( int i =0; i <arr.length;i++){
-             if(i >maxReach){
-                 return false;
-             }
+             if(i >maxReach){return false;}
              maxReach = Math.max(maxReach , i+ arr[i]);
              if(maxReach >= arr.length-1){
                  return true;
