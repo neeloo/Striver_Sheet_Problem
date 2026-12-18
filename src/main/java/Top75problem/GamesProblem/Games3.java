@@ -43,8 +43,7 @@ public class Games3 {
             return false;
         }
         if (arr[i] == 0) {
-            return true;
-        }
+            return true;}
         vis[i] = true;
         int left = i - arr[i];
         int right = i + arr[i];
