@@ -4,7 +4,6 @@ public class Games1 {
     public static void main(String[] args) {
         //leedcode -55
         int[] arr = {3, 2, 1, 0, 4};
-
     }
     private static boolean canJump(int[] arr) {
         //greedy approach-instead of checking every possible jump maintains the maximum reachable index
