@@ -1,4 +1,5 @@
 package Top75problem.GamesProblem;
+
 public class Games1 {
     public static void main(String[] args) {
         //leedcode -55
