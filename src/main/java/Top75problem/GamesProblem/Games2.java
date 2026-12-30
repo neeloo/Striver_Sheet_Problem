@@ -23,5 +23,4 @@ public class Games2 {
         return  jump;
     }
 
-
 }
